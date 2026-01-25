@@ -43,6 +43,11 @@ The corrections are applied wherever WooCommerce displays Spanish province names
 
 Currently, the plugin only corrects the four provinces listed. If you need additional corrections, please open an issue on the plugin's GitHub repository.
 
+== Screenshots ==                                                                                                   
+                                                                                                                      
+1. Province selector in WooCommerce settings showing the name "A Coruña".                                 
+2. Checkout page displaying the province name "Ourense". 
+
 == Changelog ==
 
 = 1.0.0 =

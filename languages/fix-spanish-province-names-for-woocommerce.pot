@@ -1,0 +1,40 @@
+# Copyright (C) 2026 Anxo Sánchez García
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Fix Spanish Province Names for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fix-spanish-province-names-for-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-01-25T21:45:20+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: fix-spanish-province-names-for-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: fix-spanish-province-names-for-woocommerce.php
+msgid "Fix Spanish Province Names for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: fix-spanish-province-names-for-woocommerce.php
+msgid "https://github.com/sanchezanxo/fix-spanish-province-names-for-woocommerce"
+msgstr ""
+
+#. Description of the plugin
+#: fix-spanish-province-names-for-woocommerce.php
+msgid "Restores official Galician and Catalan province names in WooCommerce."
+msgstr ""
+
+#. Author of the plugin
+#: fix-spanish-province-names-for-woocommerce.php
+msgid "Anxo Sánchez García"
+msgstr ""
+
+#. Author URI of the plugin
+#: fix-spanish-province-names-for-woocommerce.php
+msgid "https://www.anxosanchez.com/"
+msgstr ""
