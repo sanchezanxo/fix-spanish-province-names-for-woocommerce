@@ -18,10 +18,10 @@ The following corrections are applied:
 ## Screenshots
 
 ### Backend - Plugin activated
-![Plugin activated in WordPress admin](screenshot-1.png)
+![Plugin activated in WordPress admin](.wordpress-org/screenshot-1.png)
 
 ### Frontend - Checkout province selector
-![Province selector showing corrected names](screenshot-2.png)
+![Province selector showing corrected names](.wordpress-org/screenshot-2.png)
 
 ## Requirements
 
