@@ -2,8 +2,8 @@
 Contributors: anxosanchezgarcia
 Tags: woocommerce, provinces, spain, galician, catalan
 Requires at least: 6.0
-Tested up to: 6.9
-Stable tag: 1.0.0
+Tested up to: 7.2
+Stable tag: 1.0.1
 Requires PHP: 7.4
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -43,12 +43,16 @@ The corrections are applied wherever WooCommerce displays Spanish province names
 
 Currently, the plugin only corrects the four provinces listed. If you need additional corrections, please open an issue on the plugin's GitHub repository.
 
-== Screenshots ==                                                                                                   
-                                                                                                                      
-1. Province selector in WooCommerce settings showing the name "A Coruña".                                 
-2. Checkout page displaying the province name "Ourense". 
+== Screenshots ==
+
+1. Province selector in WooCommerce settings showing the name "A Coruña".
+2. Checkout page displaying the province name "Ourense".
 
 == Changelog ==
+
+= 1.0.1 =
+* Declare compatibility with the WooCommerce Cart and Checkout blocks.
+* Tested up to WordPress 7.2 and WooCommerce 11.3.
 
 = 1.0.0 =
 * Initial release.

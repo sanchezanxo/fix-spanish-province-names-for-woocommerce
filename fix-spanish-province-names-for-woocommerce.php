@@ -3,7 +3,7 @@
  * Plugin Name: Fix Spanish Province Names for WooCommerce
  * Plugin URI: https://github.com/sanchezanxo/fix-spanish-province-names-for-woocommerce
  * Description: Restores official Galician and Catalan province names in WooCommerce.
- * Version: 1.0.0
+ * Version: 1.0.1
  * Author: Anxo Sánchez García
  * Author URI: https://www.anxosanchez.com/
  * License: GPL-2.0-or-later
@@ -13,7 +13,7 @@
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
  * WC requires at least: 8.0
- * WC tested up to: 9.5
+ * WC tested up to: 11.3
  *
  * @package Fix_Spanish_Province_Names_For_WooCommerce
  */
@@ -23,11 +23,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Declare HPOS compatibility.
+ * Declare compatibility with HPOS and the Cart & Checkout blocks.
  */
 function fspn_declare_hpos_compatibility() {
 	if ( class_exists( \Automattic\WooCommerce\Utilities\FeaturesUtil::class ) ) {
 		\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'custom_order_tables', __FILE__, true );
+		\Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility( 'cart_checkout_blocks', __FILE__, true );
 	}
 }
 add_action( 'before_woocommerce_init', 'fspn_declare_hpos_compatibility' );
